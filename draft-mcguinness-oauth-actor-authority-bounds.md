@@ -20,8 +20,8 @@ venue:
   type: "Working Group"
   mail: "oauth@ietf.org"
   arch: "https://mailarchive.ietf.org/arch/browse/oauth/"
-  github: "mcguinness/draft-mcguinness-oauth-actor-profile"
-  latest: "https://mcguinness.github.io/draft-mcguinness-oauth-actor-profile/draft-mcguinness-oauth-actor-authority-bounds.html"
+  github: "mcguinness/draft-mcguinness-oauth-actor-authority-bounds"
+  latest: "https://mcguinness.github.io/draft-mcguinness-oauth-actor-authority-bounds/draft-mcguinness-oauth-actor-authority-bounds.html"
 
 author:
  -
